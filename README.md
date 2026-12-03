@@ -36,7 +36,7 @@ Thresholds are constants at the top of `src/travel_leads/segmentation.py`.
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/travel-leads.git
+git clone https://github.com/tangocgianhu/travel-leads.git
 cd travel-leads
 python -m venv .venv && source .venv/bin/activate
 pip install -e ".[dev]"
